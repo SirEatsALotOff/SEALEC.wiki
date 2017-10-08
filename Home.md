@@ -7,7 +7,7 @@ SECMD is the Seal Extended CMD. It adds some useful stuff for those rare batch p
 ***
 
 As of *ALPHA 0.0.01*, the only working utilities are:
-* [Range](http://github.com)
+* [Range](https://github.com/SirEatsALotOff/SEALEC/wiki/Range)
 * [Math](http://github.com)
 * [Time Difference](http://github.com)
 
